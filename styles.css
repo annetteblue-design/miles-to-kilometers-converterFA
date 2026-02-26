@@ -1,0 +1,103 @@
+body { background: hotpink !Important;}
+/* Reset / base */
+* {
+   box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+
+     /* center the card */
+     min-height: 100vh;
+     display: flex;
+      justify-content: center;
+      align-items: center;
+
+      padding: 24px;
+}
+
+/* Card container */
+.card {
+   width: 100%;
+   max-width: 520px;
+   background: #ffffff;
+   border: 1px solid #e6e6e6;
+   border-radius: 12px;
+   padding: 24px;
+   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin: 0 0 16px;
+     font-size: 24px;
+     color: #111;
+}
+
+/* Labels */
+label {
+   display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Inputs + Selects */
+input,
+select {
+   width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    background: #fff;
+}
+
+input:focus,
+select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+}
+
+/* Row layout for dropdowns */
+.row {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.col {
+  flex: 1;
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Result text */
+#result {
+  margin-top: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+}

@@ -1,15 +1,13 @@
-// 1. Get the elements
-const milesInput = document.getElementById('milesInput');
-const result = document.getElementById('result');
+const milesInput = document.getElementById("milesInput");
+const result = document.getElementById("result");
 
-// 2. Add event listener
-milesInput.addEventListener('input', function() {
+milesInput.addEventListener("input", function () {
+  const miles = Number(milesInput.value);
+  const kilometers = miles * 1.60934;
 
-// 3. Get the value and calculate
-const miles = milesInput.value;
-const kilometers = miles * 1.60934;
-
-// 4. Display the result
-result.textContent = miles + ' miles = ' + kilometers + ' kilometers';
-
+  if (milesInput.value === "") {
+    result.textContent = "";
+} else {
+    result.textContent = kilometers.toFixed(2) + " kilometers";
+}
 });
